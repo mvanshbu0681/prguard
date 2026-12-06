@@ -20,7 +20,7 @@ export function Film() {
           <span aria-hidden>•</span>Fifteen seconds
         </p>
         <h2 id="film-title" className={`${s.h2} ${s.reveal}`}>
-          <span>Watch Witness prove a bug</span>
+          <span>Watch PR Guard prove a bug</span>
           <span className={s.grey}>before it reaches main.</span>
         </h2>
         <FilmPlayer
@@ -29,7 +29,7 @@ export function Film() {
           srcSmall="/marketing/witness-film-720.mp4"
           poster="/marketing/witness-film-poster.jpg"
           chapters={CHAPTERS}
-          label="Witness launch film: an AI review bot's opinion is replaced by a repro test that passes at the base commit, fails at the head commit, and holds the merge."
+          label="PR Guard launch film: an AI review bot's opinion is replaced by a repro test that passes at the base commit, fails at the head commit, and holds the merge."
         />
       </div>
     </section>
