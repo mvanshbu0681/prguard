@@ -1,8 +1,6 @@
-// Section 01b, the fifteen-second launch film, is off the page for now: the
-// film shows the old Witness product (a repro test run at base and head, then
-// the merge held), and PR Guard neither runs tests nor holds merges. The
-// component is kept in src/components/v2/film/ and the video in
-// public/marketing/ so a re-cut can come back by exporting Film here again.
+// Section 01b was a launch film of the old Witness product. It is off the page, and the
+// component and video files were removed so no old-brand file is served from this site.
+// A PR Guard film can come back by exporting a new Film component from here.
 export function Film() {
   return null;
 }
