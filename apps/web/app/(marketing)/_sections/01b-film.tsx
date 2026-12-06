@@ -1,6 +1,3 @@
-// Section 01b was a launch film of the old Witness product. It is off the page, and the
-// component and video files were removed so no old-brand file is served from this site.
-// A PR Guard film can come back by exporting a new Film component from here.
-export function Film() {
-  return null;
-}
+// Section 01b: the fifteen-second launch film, right under the hero. It plays
+// muted in view; chapters seek. The film's source project lives outside the repo.
+export { Film } from "@/components/v2/film/Film";
